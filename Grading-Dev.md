@@ -9,6 +9,7 @@ In general, you can use any distribution of eclipse. You should simply install t
 2. Target Platform
 
     a) Install the development section of the [Update Site](https://kit-sdq.github.io/programming-lecture-eclipse-artemis/)
+
     b) (Alternative) Use the `docs/workingTargetDefinition.target` to create the target platform needed for this project.
 
         * Drag and drop the `docs/workingTargetDefinition.target` file into eclipse and hit the "reload target platform" link in the top right corner.
