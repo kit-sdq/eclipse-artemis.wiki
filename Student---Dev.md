@@ -25,10 +25,10 @@ To start an exam the student must select the exam in the main tab. The student w
 
 Beneath the buttons all information about the exam is shown, for example the due date.
 To end the exam the student has to end the exam with the artemis website. It is not possible to end the exam in Eclipse.
+![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/dev-artemis-student/docs/student/ExamTabNew.PNG)
 ## Artemis-Student -Preferences
 User data are persisted in the preferences. Here the student sets the base URL to Artemis and sets the user credentials. To update the preferences the " Refresh Preferences " button must be pressed in the main tab. Otherwise the changes will only take effect after a restart.
 
-![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/dev-artemis-student/docs/student/ExamTabNew.PNG)
 # Student-Plugin Development
 ## Install
 To install and run the product locally for development simply use Eclipse and install all plugins from the Update Site. For further readings follow “Development” from the Eclipse-Plugin for Grading.
