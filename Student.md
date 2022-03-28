@@ -10,7 +10,7 @@ If the student wants to delete his last changes, he uses the “Clean”-button.
 If the student wants to reset the whole local repository, for example due to added files. The student either deletes the project including the exercise in Eclipse or he uses the reset button. If he chooses the first option, he needs to make sure to delete the whole folder of the disk as well and needs to start the exercise again. The reset button on the other hand deletes the project of the selected exercises and clones the repository again automatically.
 The last button “Refresh Preferences” on the main part refreshes the set properties of the preferences tab and tries to reconnect to Artemis via REST and via websocket connection.
 
-![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/dev-artemis-student/docs/student/ExerciseTabNew.png)
+![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/main/docs/student/ExerciseTabNew.png)
 
 ## Result-Tab
 The second part is the “Result”-tab. Here the latest results of the selected exercise are shown.
@@ -19,13 +19,13 @@ In the first part of the tab general information about the result is shown. For 
 
 In the second part all executed tests are shown in a table. Here the student can see which tests he failed and maybe further information on each individual test. 
 
-![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/dev-artemis-student/docs/student/ResultTab.PNG)
+![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/main/docs/student/ResultTab.PNG)
 ## Exam Handling
 To start an exam the student must select the exam in the main tab. The student will than be asked if he wants to start the exam. Afterwards, the student selects the exercises of the started exam. Here the exercises can be edited, submitted and cleaned as normal exercises.
 
 Beneath the buttons all information about the exam is shown, for example the due date.
 To end the exam the student has to end the exam with the artemis website. It is not possible to end the exam in Eclipse.
-![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/dev-artemis-student/docs/student/ExamTabNew.PNG)
+![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/main/docs/student/ExamTabNew.PNG)
 ## Artemis-Student -Preferences
 User data are persisted in the preferences. Here the student sets the base URL to Artemis and sets the user credentials. To update the preferences the " Refresh Preferences " button must be pressed in the main tab. Otherwise the changes will only take effect after a restart.
 
@@ -34,7 +34,7 @@ User data are persisted in the preferences. Here the student sets the base URL t
 To install and run the product locally for development simply use Eclipse and install all plugins from the Update Site. For further readings follow “Development” from the Eclipse-Plugin for Grading.
 ## Architecture
 
-![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/dev-artemis-student/docs/student/CompontentDiagram.PNG)
+![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/main/docs/student/CompontentDiagram.PNG)
 The main architecture is based on the one presented in the grading-product. Only a few changes were made to split the two products. For further reading on these changes please read the “Main Changes” chapter. 
 
 The architectural idea is based on having four plugins and an API plugin over which those plugins communicate. That allows for more easily exchanging view, core/ Backend or client and also clearly defines borders, making parallel work easier and reducing coupling. The coarse architecture of the Grading-Plugin was reused and adapted to ensure a parallel development of both plugins and to enhance the reuse of code. 
@@ -57,7 +57,7 @@ Here mainly the REST-Clients are defined. For each domain a separate client was 
 The RestClientManager creates and stores all clients, to enable a simple use of all different clients.
 
 Additionally, the websocket client is implemented here. The IWebsocketClient is concerned with setting up a websocket using the STOMP and SockJs protocol. On top of that, it is secured with SLL. The ArtemisSockJsSessionHandler handles incoming SockJs events. It subscribes to two topics. One that sends an event when a new submission was pushed to a git repo and one that sends an event when new results are available.
-![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/dev-artemis-student/docs/student/RestClients.PNG)
+![](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/blob/main/docs/student/RestClients.PNG)
 # Main Changes
 The main architecture is based on the one presented in the grading-product. Only a few changes were made to split the two products. In the following these changes will be explained. For further readings on the architecture please read the Architecture chapter of the grading product. 
 
