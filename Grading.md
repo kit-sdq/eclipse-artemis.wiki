@@ -3,17 +3,16 @@
 ## How do I run the plugin?
 
 * Our GitHub CI run builds eclipse distros (Linux / Windows) containing the plugin. Download it [here](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/actions/workflows/products.yml)
-* In case you are using OS X, you might need to add our Update Site to run the plugin. It can be found [here](https://kit-sdq.github.io/programming-lecture-eclipse-artemis/)
+* In case you are using macOS, you might need to add our Update Site to run the plugin. It can be found [here](https://kit-sdq.github.io/programming-lecture-eclipse-artemis/)
 
-### Mac OS User 
-* On first open it will still say it can't be opened (cf. [#129](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/issues/129)).
+### macOS User
+* The package bundle is missing notarization thus it cannot be opened by simply double-clicking it (cf. [#129](https://github.com/kit-sdq/programming-lecture-eclipse-artemis/issues/129)).
 
 ![Gatekeeper blocking Eclipse](https://user-images.githubusercontent.com/57954163/141015847-310c44eb-a06a-49d0-ac43-f16ef580251a.png)
 
-* But with the signed distribution you can get around that by going to `System Preferences > Security & Privacy` and click `Open Anyway`. 
+* To open the application anyways, you have to open the context menu (right click) and select `Open`. This triggers the following dialog which allows you to circumvent Gatekeeper. 
 
-![SecurityAndPrivacy](https://user-images.githubusercontent.com/57954163/141016010-22ad6da0-1c1d-4572-b0c1-96cc165b8ce1.png)
-
+![Extended Dialog](https://user-images.githubusercontent.com/27555723/165914469-e91b74b5-1643-4328-a640-ea36d5bb66bc.png)
 
 ### Working with the GUI
 The GUI consists (mainly) of two parts:
