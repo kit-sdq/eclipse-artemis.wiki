@@ -1,6 +1,3 @@
-# Programming Lecture: Eclipse Artemis
-
-
 Developers should look [here](Development.md).
 
 ## How do I run the plugin?
