@@ -1,5 +1,3 @@
-# Development
-
 This section is about the development in the grading (but also for the
 student) edition.
 
